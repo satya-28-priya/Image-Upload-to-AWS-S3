@@ -1,1 +1,0 @@
-# Image-Upload-to-AWS-S3
